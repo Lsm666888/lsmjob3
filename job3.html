@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>贝斯社招新</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+        .music-control {
+            position: absolute;
+            top: 1rem;
+            left: 1rem;
+            cursor: pointer;
+        }
+        nav {
+            background-color: #444;
+            padding: 1rem;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 1rem;
+            text-decoration: none;
+        }
+        section {
+            padding: 2rem;
+            margin: 1rem auto;
+            max-width: 1000px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #333;
+            border-bottom: 2px solid #444;
+            padding-bottom: 0.5rem;
+        }
+        .back-to-top {
+            display: inline-block;
+            margin-top: 1rem;
+            padding: 0.5rem 1rem;
+            background-color: #444;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 0.8rem;
+            text-align: center;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        .photo-container {
+            text-align: center;
+            margin: 2rem 0;
+        }
+        .photo {
+            max-width: 80%;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+        .video-container {
+            text-align: center;
+            margin: 2rem 0;
+        }
+        form table {
+            margin: 0 auto;
+            max-width: 800px;
+        }
+        form td:first-child {
+            text-align: right;
+            font-weight: bold;
+        }
+        textarea {
+            width: 100%;
+            height: 100px;
+        }
+        .submit-reset {
+            text-align: center;
+            margin: 1rem 0;
+        }
+        .submit-reset input {
+            margin: 0 1rem;
+            padding: 0.5rem 1rem;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="music-control" onclick="document.getElementById('bg-music').play()">
+            <span>▶ 播放音乐</span>
+        </div>
+        <h1>贝斯社招新啦！</h1>
+        <p>用律动的低音，奏响青春的节奏</p>
+        <audio id="bg-music" loop>
+            <source src="bass-club-theme.mp3" type="audio/mpeg">
+            您的浏览器不支持音频播放
+        </audio>
+    </header>
+
+    <nav>
+        <a href="#intro">社团简介</a> |
+        <a href="#activities">活动安排</a> |
+        <a href="#showcase">风采展示</a> |
+        <a href="#stories">社员故事</a> |
+        <a href="#signup">在线报名</a>
+    </nav>
+
+    <section id="intro">
+        <h2>社团简介</h2>
+        <p>我校贝斯社成立于2010年，是校内专注于低音律动艺术的特色音乐社团。十三年来，贝斯社始终以"传递低音魅力，培养律动意识"为宗旨，为广大贝斯爱好者搭建了一个学习交流、展示自我的专业平台。</p>
+        <p>社团现有成员150余人，涵盖各个年级和专业。我们拥有专业的排练室两间，配备了各类贝斯设备——包括电贝斯、木贝斯、 fretless无品贝斯等共20余把，以及专业的音箱和效果器系统，为社员提供了优良的练习环境。社团还聘请了知名乐队贝斯手作为指导老师，定期开展专业培训。</p>
+        <p>贝斯社的活动形式多样，每周固定开展贝斯技巧训练、乐理知识讲座和乐队合奏练习，每月组织风格各异的主题演出，每学期举办校内贝斯大赛和音乐风格鉴赏活动。我们积极参与校内外各类音乐演出和比赛，为社员提供了丰富的实践机会。</p>
+        <p>无论你是拥有多年演奏经验的贝斯手，还是刚刚入门的新手，甚至是对贝斯一无所知但对音乐节奏充满兴趣的同学，贝斯社都热烈欢迎你的加入。在这里，你可以找到志同道合的音乐伙伴，提升自己的演奏技巧，感受低音律动带来的独特魅力。</p>
+        <p>多年来，贝斯社培养了大批优秀的贝斯手，许多社员在校期间组建了自己的乐队，活跃在各类音乐舞台上。社团也多次被评为校级"特色社团"，成为学校音乐文化建设中不可或缺的力量。</p>
+        <p>我们相信，贝斯是音乐的基石，是节奏的灵魂。加入贝斯社，让我们一起用低频的力量震撼舞台，用律动的魅力感染每一个人。在这里，你不仅能学到专业的贝斯技巧，更能感受到团队合作的乐趣，收获珍贵的友谊和难忘的青春记忆。</p>
+        <p>贝斯社期待你的加入，让我们共同谱写属于我们的青春乐章，用低音的力量传递音乐的美好！</p>
+        <a href="#" class="back-to-top">返回顶部</a>
+    </section>
+
+    <section id="activities">
+        <h2>活动安排</h2>
+        <table>
+            <tr>
+                <th colspan="4">贝斯社 2025 年春季学期活动安排表</th>
+            </tr>
+            <tr>
+                <th>活动时间</th>
+                <th>活动内容</th>
+                <th>地点</th>
+                <th>参与对象</th>
+            </tr>
+            <tr>
+                <td>2025年3月10日</td>
+                <td>新成员见面会</td>
+                <td rowspan="2">大学生活动中心302室</td>
+                <td>全体新成员</td>
+            </tr>
+            <tr>
+                <td>2025年3月17日</td>
+                <td>贝斯基础教学公开课</td>
+                <td>全体社员</td>
+            </tr>
+            <tr>
+                <td>每周五19:00-21:00</td>
+                <td>常规排练</td>
+                <td>音乐楼排练室</td>
+                <td>全体社员</td>
+            </tr>
+            <tr>
+                <td>2025年4月中旬</td>
+                <td>贝斯技巧工作坊</td>
+                <td>音乐楼201教室</td>
+                <td>有一定基础的社员</td>
+            </tr>
+            <tr>
+                <td>2025年5月1日</td>
+                <td>"五一"校园音乐节演出</td>
+                <td>学校大礼堂</td>
+                <td>表演组社员</td>
+            </tr>
+            <tr>
+                <td>2025年5月下旬</td>
+                <td>校内贝斯大赛</td>
+                <td>活动中心报告厅</td>
+                <td>全体社员及校内爱好者</td>
+            </tr>
+            <tr>
+                <td>2025年6月下旬</td>
+                <td>学期总结暨成果展示晚会</td>
+                <td>学校大礼堂</td>
+                <td>全体社员</td>
+            </tr>
+        </table>
+        <a href="#" class="back-to-top">返回顶部</a>
+    </section>
+
+    <section id="showcase">
+        <h2>风采展示</h2>
+        <div class="photo-container">
+            <a href="club_intro.html">
+                <img src="bass-club-performance.jpg" alt="贝斯社日常演奏照片" class="photo">
+            </a>
+            <p>点击图片查看更多活动详情</p>
+        </div>
+        
+        <div class="video-container">
+            <h3>贝斯社精彩瞬间</h3>
+            <embed src="bass-club-video.mp4" width="800" height="450" type="video/mp4">
+        </div>
+        <a href="#" class="back-to-top">返回顶部</a>
+    </section>
+
+    <section id="stories">
+        <h2>社员故事（节选）</h2>
+        <p>当我第一次踏入贝斯社的排练室时，墙上挂满的各式贝斯和空气中弥漫的音乐气息就让我深深着迷。作为一个对音乐一窍不通的工科生，我从未想过自己会与贝斯结下如此深的缘分。</p>
+        <p>记得刚开始学习贝斯时，简单的拨弦动作都让我手忙脚乱。手指磨出了茧子，手腕酸痛是家常便饭。但每当看到社团里的学长学姐们用贝斯奏出动人的旋律，我就充满了动力。社长是一位大四的学长，他耐心地教我基础技巧，告诉我贝斯虽然不像吉他那样耀眼，不像鼓那样奔放，但它是整个乐队的基石，是连接旋律与节奏的桥梁。</p>
+        <p>在贝斯社的第一年，我参加了每周的常规排练，从最简单的根音开始练起，逐渐掌握了不同的演奏技巧和音乐风格。社团里的氛围非常好，大家互相帮助，共同进步。有一次，为了准备校园文化节的演出，我们连续两周每天排练到深夜。虽然很累，但当我们在舞台上完美演绎完那首《Comfortably Numb》时，台下热烈的掌声让我感受到了前所未有的成就感。</p>
+        <p>除了演奏技巧的提升，贝斯社还让我收获了珍贵的友谊。我们一起在排练室挥洒汗水，一起在演出后台紧张准备，一起在演出成功后欢呼雀跃。这些经历让我的大学生活变得丰富多彩，也让我从一个性格内向的人变得更加开朗自信。</p>
+        <p>现在我已经是贝斯社的副社长了，每当看到新成员眼中闪烁着和我当初一样的好奇与期待时，我就会想起自己加入社团的初心。贝斯不仅是一种乐器，更是一种生活态度——它教会我脚踏实地，注重基础，同时也让我懂得团队合作的重要性。</p>
+        <p>对于那些想要加入贝斯社的学弟学妹们，我想说：无论你有没有音乐基础，只要你对贝斯和音乐有兴趣，这里就有适合你的位置。贝斯或许不是舞台上最耀眼的乐器，但它用沉稳的低音支撑着整个乐队，就像生活中那些默默付出却不可或缺的力量。</p>
+        <p>在贝斯社的这段时光，是我大学生涯中最宝贵的记忆之一。它不仅让我学会了一门乐器，更让我找到了一群志同道合的朋友，发现了音乐世界的无限可能。我相信，这里也会成为你们大学生活中最精彩的一部分。</p>
+        <a href="#" class="back-to-top">返回顶部</a>
+    </section>
+
+    <section id="signup">
+        <h2>贝斯社在线报名表</h2>
+        <form action="#" method="post">
+            <table>
+                <tr>
+                    <td>姓名：</td>
+                    <td><input type="text" name="name" required></td>
+                </tr>
+                <tr>
+                    <td>性别：</td>
+                    <td>
+                        <input type="radio" name="gender" value="male" required>男
+                        <input type="radio" name="gender" value="female">女
+                    </td>
+                </tr>
+                <tr>
+                    <td>出生日期：</td>
+                    <td>
+                        <input type="text" name="birthyear" placeholder="年" required>
+                        <input type="text" name="birthmonth" placeholder="月" required>
+                        <input type="text" name="birthday" placeholder="日" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td>手机：</td>
+                    <td><input type="text" name="phone" required></td>
+                </tr>
+                <tr>
+                    <td>邮箱：</td>
+                    <td><input type="text" name="email" required></td>
+                </tr>
+                <tr>
+                    <td>是否有贝斯基础：</td>
+                    <td>
+                        <input type="radio" name="experience" value="yes" required>有
+                        <input type="radio" name="experience" value="no">无
+                    </td>
+                </tr>
+                <tr>
+                    <td>兴趣方向：</td>
+                    <td>
+                        <input type="checkbox" name="interest" value="rock">摇滚
+                        <input type="checkbox" name="interest" value="jazz">爵士
+                        <input type="checkbox" name="interest" value="funk">放克
+                        <input type="checkbox" name="interest" value="pop">流行
+                        <input type="checkbox" name="interest" value="classical">古典
+                    </td>
+                </tr>
+                <tr>
+                    <td>年级：</td>
+                    <td>
+                        <select name="grade" required>
+                            <option value="">请选择</option>
+                            <option value="freshman">大一</option>
+                            <option value="sophomore">大二</option>
+                            <option value="junior">大三</option>
+                            <option value="senior">大四</option>
+                            <option value="graduate">研究生</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>自我介绍：</td>
+                    <td>
+                        <textarea name="introduction" placeholder="请简单介绍自己、以及加入贝斯社的理由……" required></textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td>是否服从活动安排：</td>
+                    <td>
+                        <input type="radio" name="arrangement" value="yes" required>是
+                        <input type="radio" name="arrangement" value="no">否
+                    </td>
+                </tr>
+            </table>
+            <div class="submit-reset">
+                <input type="submit" value="提交">
+                <input type="reset" value="重置">
+            </div>
+        </form>
+        <a href="#" class="back-to-top">返回顶部</a>
+    </section>
+</body>
+</html>
